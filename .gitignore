@@ -1,0 +1,11 @@
+# Large/generated files
+similarity.pkl
+movies.pkl
+movies_dict.pkl
+tmdb_5000_credits.xlsx
+
+# Auto-generated
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
+*.pyc
